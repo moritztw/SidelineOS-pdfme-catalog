@@ -1,0 +1,142 @@
+{
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [15, 15, 15, 15]
+  },
+  "pdfmeVersion": "6.2.8",
+  "schemas": [
+    [
+      {
+        "name": "clubName",
+        "type": "text",
+        "content": "SidelineOS Lions e.V.",
+        "position": { "x": 15, "y": 15 },
+        "width": 118,
+        "height": 10,
+        "fontSize": 18,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "noticeCategory",
+        "type": "text",
+        "content": "Vereinsmitteilung & Team-Info",
+        "position": { "x": 15, "y": 26 },
+        "width": 118,
+        "height": 7,
+        "fontSize": 11,
+        "fontColor": "#1e3a8a"
+      },
+      {
+        "name": "publishDate",
+        "type": "text",
+        "content": "Stand: 08.12.2026",
+        "position": { "x": 137, "y": 17 },
+        "width": 58,
+        "height": 8,
+        "alignment": "right",
+        "fontSize": 10,
+        "fontColor": "#475569"
+      },
+      {
+        "name": "headerDivider",
+        "type": "line",
+        "position": { "x": 15, "y": 36 },
+        "width": 180,
+        "height": 0.5,
+        "color": "#cbd5e1",
+        "readOnly": true
+      },
+      {
+        "name": "headline",
+        "type": "text",
+        "content": "Saisonauftakt & Elternabend 2027",
+        "position": { "x": 15, "y": 43 },
+        "width": 180,
+        "height": 11,
+        "fontSize": 16,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "eventBox",
+        "type": "rectangle",
+        "position": { "x": 15, "y": 58 },
+        "width": 180,
+        "height": 24,
+        "borderWidth": 0.4,
+        "borderColor": "#cbd5e1",
+        "color": "#f8fafc",
+        "readOnly": true,
+        "radius": 2
+      },
+      {
+        "name": "eventMeta",
+        "type": "multiVariableText",
+        "content": "{\"eventDate\":\"18.01.2027\",\"eventTime\":\"18:30 Uhr\",\"eventVenue\":\"Vereinsheim Nord\",\"audience\":\"U19 & Eltern\"}",
+        "text": "Termin: {eventDate}  |  Uhrzeit: {eventTime}\nOrt: {eventVenue}  |  Zielgruppe: {audience}",
+        "variables": ["eventDate", "eventTime", "eventVenue", "audience"],
+        "position": { "x": 19, "y": 62 },
+        "width": 172,
+        "height": 16,
+        "fontSize": 10,
+        "lineHeight": 1.35,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "bodyText",
+        "type": "text",
+        "content": "Hier stehen die wichtigsten Informationen zur Organisation, Trainingszeiten und Auswärtsfahrten der kommenden Saison.",
+        "position": { "x": 15, "y": 90 },
+        "width": 180,
+        "height": 128,
+        "fontSize": 10.5,
+        "lineHeight": 1.45,
+        "fontColor": "#1e293b"
+      },
+      {
+        "name": "actionBox",
+        "type": "rectangle",
+        "position": { "x": 15, "y": 225 },
+        "width": 180,
+        "height": 26,
+        "borderWidth": 0.5,
+        "borderColor": "#1e3a8a",
+        "color": "#ffffff",
+        "readOnly": true,
+        "radius": 2
+      },
+      {
+        "name": "actionHint",
+        "type": "text",
+        "content": "Rückmeldung bitte bis spätestens 12.01.2027 direkt über SidelineOS oder per E-Mail an die Team-Organisation.",
+        "position": { "x": 19, "y": 229 },
+        "width": 172,
+        "height": 18,
+        "fontSize": 10,
+        "lineHeight": 1.35,
+        "fontColor": "#1e3a8a"
+      },
+      {
+        "name": "footerDivider",
+        "type": "line",
+        "position": { "x": 15, "y": 260 },
+        "width": 180,
+        "height": 0.5,
+        "color": "#cbd5e1",
+        "readOnly": true
+      },
+      {
+        "name": "contactFooter",
+        "type": "multiVariableText",
+        "content": "{\"contactName\":\"Laura Teamleitung\",\"contactEmail\":\"orga@lions-example.de\",\"contactPhone\":\"+49 170 000000\"}",
+        "text": "Ansprechpartner: {contactName}  |  E-Mail: {contactEmail}  |  Tel.: {contactPhone}",
+        "variables": ["contactName", "contactEmail", "contactPhone"],
+        "position": { "x": 15, "y": 265 },
+        "width": 180,
+        "height": 12,
+        "fontSize": 9.5,
+        "fontColor": "#475569"
+      }
+    ]
+  ]
+}

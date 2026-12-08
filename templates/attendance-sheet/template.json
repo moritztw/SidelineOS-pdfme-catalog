@@ -1,0 +1,181 @@
+{
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [15, 15, 15, 15]
+  },
+  "pdfmeVersion": "6.2.8",
+  "schemas": [
+    [
+      {
+        "name": "clubName",
+        "type": "text",
+        "content": "SidelineOS Lions e.V.",
+        "position": { "x": 15, "y": 15 },
+        "width": 118,
+        "height": 10,
+        "fontSize": 18,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "documentTitle",
+        "type": "text",
+        "content": "Trainings-Anwesenheitsliste",
+        "position": { "x": 15, "y": 26 },
+        "width": 118,
+        "height": 8,
+        "fontSize": 12,
+        "fontColor": "#475569"
+      },
+      {
+        "name": "sessionDate",
+        "type": "date",
+        "format": "dd.MM.yyyy",
+        "content": "2026/12/08",
+        "position": { "x": 137, "y": 17 },
+        "width": 58,
+        "height": 8,
+        "alignment": "right",
+        "fontSize": 10,
+        "fontColor": "#334155"
+      },
+      {
+        "name": "headerDivider",
+        "type": "line",
+        "position": { "x": 15, "y": 37 },
+        "width": 180,
+        "height": 0.5,
+        "color": "#cbd5e1",
+        "readOnly": true
+      },
+      {
+        "name": "sessionMeta",
+        "type": "multiVariableText",
+        "content": "{\"team\":\"Seniors Tackle\",\"sessionType\":\"Teamtraining\",\"location\":\"Sportpark Nord\"}",
+        "text": "Team: {team}  |  Einheit: {sessionType}  |  Ort: {location}",
+        "variables": ["team", "sessionType", "location"],
+        "position": { "x": 15, "y": 42 },
+        "width": 180,
+        "height": 8,
+        "fontSize": 10,
+        "fontColor": "#1e293b"
+      },
+      {
+        "name": "summaryBox",
+        "type": "rectangle",
+        "position": { "x": 15, "y": 53 },
+        "width": 180,
+        "height": 22,
+        "borderWidth": 0.4,
+        "borderColor": "#cbd5e1",
+        "color": "#f8fafc",
+        "readOnly": true,
+        "radius": 2
+      },
+      {
+        "name": "attendanceSummary",
+        "type": "multiVariableText",
+        "content": "{\"present\":\"28\",\"excused\":\"4\",\"absent\":\"1\"}",
+        "text": "Anwesend: {present}  |  Entschuldigt: {excused}  |  Unentschuldigt: {absent}",
+        "variables": ["present", "excused", "absent"],
+        "position": { "x": 19, "y": 57 },
+        "width": 172,
+        "height": 7,
+        "fontSize": 10,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "coachNotes",
+        "type": "text",
+        "content": "Schwerpunkt: 7-on-7 Redzone, Special Teams Punt-Coverage.",
+        "position": { "x": 19, "y": 65 },
+        "width": 172,
+        "height": 7,
+        "fontSize": 9.5,
+        "fontColor": "#475569"
+      },
+      {
+        "name": "attendanceTable",
+        "type": "table",
+        "position": { "x": 15, "y": 81 },
+        "width": 180,
+        "height": 110,
+        "content": "[[\"#12\",\"Max Mustermann\",\"QB\",\"Anwesend\",\"Vollständig\"],[\"#24\",\"Jonas Weber\",\"RB\",\"Anwesend\",\"Tape Sprunggelenk\"],[\"#55\",\"Tim Beispiel\",\"LB\",\"Entschuldigt\",\"Beruflich verhindert\"],[\"#88\",\"Lukas Muster\",\"WR\",\"Unentschuldigt\",\"Rücksprache offen\"]]",
+        "showHead": true,
+        "repeatHead": true,
+        "head": ["Nr.", "Spielername", "Position", "Status", "Bemerkung"],
+        "headWidthPercentages": [10, 34, 14, 18, 24],
+        "tableStyles": {
+          "borderColor": "#cbd5e1",
+          "borderWidth": 0.3
+        },
+        "headStyles": {
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "fontSize": 10,
+          "lineHeight": 1,
+          "characterSpacing": 0,
+          "fontColor": "#ffffff",
+          "backgroundColor": "#1e3a8a",
+          "borderColor": "",
+          "borderWidth": { "top": 0, "right": 0, "bottom": 0, "left": 0 },
+          "padding": { "top": 4, "right": 5, "bottom": 4, "left": 5 }
+        },
+        "bodyStyles": {
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "fontSize": 9.5,
+          "lineHeight": 1.1,
+          "characterSpacing": 0,
+          "fontColor": "#0f172a",
+          "backgroundColor": "",
+          "borderColor": "#e2e8f0",
+          "borderWidth": { "top": 0.1, "right": 0.1, "bottom": 0.1, "left": 0.1 },
+          "padding": { "top": 4, "right": 5, "bottom": 4, "left": 5 },
+          "alternateBackgroundColor": "#f8fafc"
+        },
+        "columnStyles": {}
+      },
+      {
+        "name": "signatureLine",
+        "type": "line",
+        "position": { "x": 15, "y": 270 },
+        "width": 80,
+        "height": 0.5,
+        "color": "#94a3b8",
+        "readOnly": true
+      },
+      {
+        "name": "signatureLabel",
+        "type": "text",
+        "content": "Unterschrift Trainer / Team-Admin",
+        "position": { "x": 15, "y": 272 },
+        "width": 80,
+        "height": 6,
+        "fontSize": 9,
+        "fontColor": "#64748b",
+        "readOnly": true
+      },
+      {
+        "name": "dateLine",
+        "type": "line",
+        "position": { "x": 115, "y": 270 },
+        "width": 80,
+        "height": 0.5,
+        "color": "#94a3b8",
+        "readOnly": true
+      },
+      {
+        "name": "dateLabel",
+        "type": "text",
+        "content": "Ort, Datum",
+        "position": { "x": 115, "y": 272 },
+        "width": 80,
+        "height": 6,
+        "fontSize": 9,
+        "fontColor": "#64748b",
+        "readOnly": true
+      }
+    ]
+  ]
+}

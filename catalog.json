@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "templates": [
+    {
+      "id": "roster-default",
+      "name": "Team-Kaderliste (Standard)",
+      "version": "1.0.0",
+      "descriptionDe": "Übersichtliche A4-Kaderliste mit Vereinskopf, Team-Zeile und Spieler-Tabelle (Nr., Name, Position, Status).",
+      "descriptionEn": "Clean A4 team roster with club header, team summary, and player table (number, name, position, status).",
+      "category": "roster",
+      "domain": "core",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/roster-default/template.json",
+      "sampleDataPath": "templates/roster-default/sample-data.json",
+      "sha256": "dce51a0b3ff7e8ed91a9b31f840d1ab35c48ea8a818cf3b2a5855a9f12167920",
+      "placeholders": [
+        "clubName",
+        "documentTitle",
+        "seasonDate",
+        "teamSummary",
+        "rosterTable"
+      ]
+    },
+    {
+      "id": "gameday-sheet",
+      "name": "Spieltags-Checkliste",
+      "version": "1.0.0",
+      "descriptionDe": "Vorlage für die Spieltagsvorbereitung mit Gegner/Spielort, Abhak-Boxen und Hinweisfeld.",
+      "descriptionEn": "Gameday preparation checklist with opponent, venue, checkboxes, and notes box.",
+      "category": "gameday",
+      "domain": "core",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/gameday-sheet/template.json",
+      "sampleDataPath": "templates/gameday-sheet/sample-data.json",
+      "sha256": "272c85c21d1eba34da8cffdae4da6354c89ff3b46c657ae3f205e63a8caa1699",
+      "placeholders": [
+        "clubName",
+        "matchupTitle",
+        "kickoffDate",
+        "gameInfo",
+        "checkPasses",
+        "checkMedical",
+        "checkEquipment",
+        "notes"
+      ]
+    },
+    {
+      "id": "playbook-page",
+      "name": "Playbook-Einzelseite",
+      "version": "1.0.0",
+      "descriptionDe": "A4-Einzelseite für Spielzüge mit Formation, Diagramm-Rahmen und Coaching-Points.",
+      "descriptionEn": "A4 single play sheet with formation tag, diagram frame, and coaching points.",
+      "category": "playbook",
+      "domain": "playbook",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/playbook-page/template.json",
+      "sampleDataPath": "templates/playbook-page/sample-data.json",
+      "sha256": "abb843b4bdbf6d8baa51680cfad5863f6f010a22b2763d588ef2c04fc15c9988",
+      "placeholders": [
+        "playName",
+        "formationTag",
+        "diagramCaption",
+        "coachingPoints"
+      ]
+    },
+    {
+      "id": "attendance-sheet",
+      "name": "Trainings-Anwesenheitsliste",
+      "version": "1.0.0",
+      "descriptionDe": "A4-Anwesenheitsliste mit Datumsfeld, Trainings-Zusammenfassung, Spieler-Tabelle und Unterschriftszeilen.",
+      "descriptionEn": "A4 training attendance sheet with date field, session summary, player table, and signature lines.",
+      "category": "attendance",
+      "domain": "attendance",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/attendance-sheet/template.json",
+      "sampleDataPath": "templates/attendance-sheet/sample-data.json",
+      "sha256": "8cd4bdfe9655dded9d733b5fdf3432fbaac39ca2cff07e8b9e50c6072f6f92b9",
+      "placeholders": [
+        "clubName",
+        "documentTitle",
+        "sessionDate",
+        "sessionMeta",
+        "attendanceSummary",
+        "coachNotes",
+        "attendanceTable"
+      ]
+    },
+    {
+      "id": "club-notice",
+      "name": "Vereinsmitteilung & Aushang",
+      "version": "1.0.0",
+      "descriptionDe": "Drucktauglicher A4-Aushang für Vereins- und Team-Informationen mit Termin-Box, Rückmeldehinweis und Kontaktzeile.",
+      "descriptionEn": "Print-ready A4 club and team notice with event metadata box, call-to-action box, and contact footer.",
+      "category": "general",
+      "domain": "core",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/club-notice/template.json",
+      "sampleDataPath": "templates/club-notice/sample-data.json",
+      "sha256": "e14f571f341324e687801b0230bf04f5cd4bdd9af5c146981ca2fce2a11768ee",
+      "placeholders": [
+        "clubName",
+        "noticeCategory",
+        "publishDate",
+        "headline",
+        "eventMeta",
+        "bodyText",
+        "actionHint",
+        "contactFooter"
+      ]
+    },
+    {
+      "id": "depth-chart",
+      "name": "Depth Chart (A4 Querformat)",
+      "version": "1.0.0",
+      "descriptionDe": "A4-Querformat-Vorlage für Offense/Defense/Special-Teams Depth Charts mit 1st/2nd/3rd String und Positions-Notizen.",
+      "descriptionEn": "A4 landscape depth chart template for offense, defense, or special teams with 1st/2nd/3rd string columns.",
+      "category": "roster",
+      "domain": "core",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/depth-chart/template.json",
+      "sampleDataPath": "templates/depth-chart/sample-data.json",
+      "sha256": "a9a79fd57d656deccdc7f9846ae249a489595cf778aa02af065d666a8fb47b5b",
+      "placeholders": [
+        "clubName",
+        "unitTitle",
+        "seasonWeek",
+        "depthMeta",
+        "depthTable"
+      ]
+    }
+  ]
+}

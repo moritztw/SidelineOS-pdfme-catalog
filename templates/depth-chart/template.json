@@ -1,0 +1,117 @@
+{
+  "basePdf": {
+    "width": 297,
+    "height": 210,
+    "padding": [12, 12, 12, 12]
+  },
+  "pdfmeVersion": "6.2.8",
+  "schemas": [
+    [
+      {
+        "name": "clubName",
+        "type": "text",
+        "content": "SidelineOS Lions e.V.",
+        "position": { "x": 12, "y": 12 },
+        "width": 175,
+        "height": 10,
+        "fontSize": 17,
+        "fontColor": "#0f172a"
+      },
+      {
+        "name": "unitTitle",
+        "type": "text",
+        "content": "Depth Chart — Offense",
+        "position": { "x": 12, "y": 23 },
+        "width": 175,
+        "height": 7,
+        "fontSize": 11,
+        "fontColor": "#1e3a8a"
+      },
+      {
+        "name": "seasonWeek",
+        "type": "text",
+        "content": "Saison 2026 · Spieltag 6",
+        "position": { "x": 195, "y": 14 },
+        "width": 90,
+        "height": 8,
+        "alignment": "right",
+        "fontSize": 10,
+        "fontColor": "#334155"
+      },
+      {
+        "name": "headerDivider",
+        "type": "line",
+        "position": { "x": 12, "y": 33 },
+        "width": 273,
+        "height": 0.5,
+        "color": "#cbd5e1",
+        "readOnly": true
+      },
+      {
+        "name": "depthMeta",
+        "type": "multiVariableText",
+        "content": "{\"team\":\"Seniors Tackle\",\"unit\":\"Offense\",\"updatedAt\":\"08.12.2026\",\"coordinator\":\"M. Coach\"}",
+        "text": "Team: {team}  |  Unit: {unit}  |  Stand: {updatedAt}  |  Koordinator: {coordinator}",
+        "variables": ["team", "unit", "updatedAt", "coordinator"],
+        "position": { "x": 12, "y": 37 },
+        "width": 273,
+        "height": 7,
+        "fontSize": 10,
+        "fontColor": "#1e293b"
+      },
+      {
+        "name": "depthTable",
+        "type": "table",
+        "position": { "x": 12, "y": 48 },
+        "width": 273,
+        "height": 128,
+        "content": "[[\"QB\",\"#12 Max Mustermann (C)\",\"#7 Jan Becker\",\"#19 Paul Neumann\",\"Starter bestätigt\"],[\"RB\",\"#24 Jonas Weber\",\"#33 Leon Hartmann\",\"#28 Noah Klein\",\"Rotation 3rd Down\"],[\"WR-X\",\"#88 Lukas Muster (Q)\",\"#81 Timo Scholz\",\"#84 Nico Brandt\",\"Fitness-Test Fr.\"],[\"LT\",\"#71 Felix Richter\",\"#74 Erik Vogel\",\"#79 Ben Schuster\",\"Voll belastbar\"]]",
+        "showHead": true,
+        "repeatHead": true,
+        "head": ["Position", "1st String (Starter)", "2nd String (Backup)", "3rd String / Reserve", "Notiz"],
+        "headWidthPercentages": [12, 24, 24, 22, 18],
+        "tableStyles": {
+          "borderColor": "#cbd5e1",
+          "borderWidth": 0.3
+        },
+        "headStyles": {
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "fontSize": 10,
+          "lineHeight": 1,
+          "characterSpacing": 0,
+          "fontColor": "#ffffff",
+          "backgroundColor": "#1e3a8a",
+          "borderColor": "",
+          "borderWidth": { "top": 0, "right": 0, "bottom": 0, "left": 0 },
+          "padding": { "top": 4, "right": 5, "bottom": 4, "left": 5 }
+        },
+        "bodyStyles": {
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "fontSize": 9.5,
+          "lineHeight": 1.1,
+          "characterSpacing": 0,
+          "fontColor": "#0f172a",
+          "backgroundColor": "",
+          "borderColor": "#e2e8f0",
+          "borderWidth": { "top": 0.1, "right": 0.1, "bottom": 0.1, "left": 0.1 },
+          "padding": { "top": 4, "right": 5, "bottom": 4, "left": 5 },
+          "alternateBackgroundColor": "#f8fafc"
+        },
+        "columnStyles": {}
+      },
+      {
+        "name": "legendFooter",
+        "type": "text",
+        "content": "Legende: (C) Team-Captain · (Q) Fraglich · (IR) Verletzt · Druckoptimiert für A4 Querformat",
+        "position": { "x": 12, "y": 190 },
+        "width": 273,
+        "height": 6,
+        "fontSize": 8.5,
+        "fontColor": "#64748b",
+        "readOnly": true
+      }
+    ]
+  ]
+}

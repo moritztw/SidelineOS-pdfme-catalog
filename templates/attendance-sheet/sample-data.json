@@ -1,0 +1,11 @@
+[
+  {
+    "clubName": "SidelineOS Lions e.V.",
+    "documentTitle": "Trainings-Anwesenheitsliste — Woche 49",
+    "sessionDate": "2026/12/08",
+    "sessionMeta": "{\"team\":\"Seniors Tackle\",\"sessionType\":\"Abendtraining (Pads)\",\"location\":\"Sportpark Nord, Kunstrasen\"}",
+    "attendanceSummary": "{\"present\":\"31\",\"excused\":\"4\",\"absent\":\"1\"}",
+    "coachNotes": "Fokus: Redzone Offense, Blitz-Pickup und Field-Goal-Unit.",
+    "attendanceTable": "[[\"#12\",\"Max Mustermann\",\"QB\",\"Anwesend\",\"Vollständig\"],[\"#24\",\"Jonas Weber\",\"RB\",\"Anwesend\",\"Limited Contact\"],[\"#52\",\"Felix Richter\",\"OL\",\"Anwesend\",\"Vollständig\"],[\"#55\",\"Tim Beispiel\",\"LB\",\"Entschuldigt\",\"Dienstreise\"],[\"#88\",\"Lukas Muster\",\"WR\",\"Unentschuldigt\",\"Trainer kontaktiert\"]]"
+  }
+]

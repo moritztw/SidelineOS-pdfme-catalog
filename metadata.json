@@ -1,0 +1,6 @@
+{
+  "name": "SidelineOS PDFme-Katalog",
+  "description": "Katalog-Workbench und Live-PDF-Vorschau für pdfme 6.2.8 Vorlagen des SidelineOS-Plugins sidelineos-pdfme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
