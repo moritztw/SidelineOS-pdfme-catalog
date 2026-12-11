@@ -1,0 +1,420 @@
+{
+  "basePdf": {
+    "width": 210,
+    "height": 297,
+    "padding": [
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "schemas": [
+    [
+      {
+        "name": "playName",
+        "type": "text",
+        "position": {
+          "x": 15,
+          "y": 15
+        },
+        "width": 97,
+        "height": 8.5,
+        "fontSize": 17,
+        "fontColor": "#0f172a",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "31 Trap"
+      },
+      {
+        "name": "teamName",
+        "type": "text",
+        "position": {
+          "x": 15,
+          "y": 24
+        },
+        "width": 97,
+        "height": 5.5,
+        "fontSize": 10.5,
+        "fontColor": "#1e3a8a",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Hannover Stampeders"
+      },
+      {
+        "name": "lbl_playbook",
+        "type": "text",
+        "position": {
+          "x": 15,
+          "y": 30
+        },
+        "width": 18,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Playbook:",
+        "readOnly": true
+      },
+      {
+        "name": "playbookName",
+        "type": "text",
+        "position": {
+          "x": 33,
+          "y": 30
+        },
+        "width": 52,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#1e293b",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Offense Base"
+      },
+      {
+        "name": "lbl_season",
+        "type": "text",
+        "position": {
+          "x": 86,
+          "y": 30
+        },
+        "width": 13,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Saison:",
+        "readOnly": true
+      },
+      {
+        "name": "season",
+        "type": "text",
+        "position": {
+          "x": 99,
+          "y": 30
+        },
+        "width": 13,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#1e293b",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "2026"
+      },
+      {
+        "name": "metaCardBg",
+        "type": "rectangle",
+        "position": {
+          "x": 115,
+          "y": 15
+        },
+        "width": 80,
+        "height": 21,
+        "borderWidth": 0.4,
+        "borderColor": "#cbd5e1",
+        "color": "#f8fafc",
+        "readOnly": true
+      },
+      {
+        "name": "lbl_formation",
+        "type": "text",
+        "position": {
+          "x": 118,
+          "y": 16.5
+        },
+        "width": 18,
+        "height": 5,
+        "fontSize": 8,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Formation:",
+        "readOnly": true
+      },
+      {
+        "name": "formationName",
+        "type": "text",
+        "position": {
+          "x": 136,
+          "y": 16.5
+        },
+        "width": 31,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#0f172a",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Pro I"
+      },
+      {
+        "name": "formationTag",
+        "type": "text",
+        "position": {
+          "x": 168,
+          "y": 16.5
+        },
+        "width": 24,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#1e3a8a",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "content": "Right"
+      },
+      {
+        "name": "lbl_playType",
+        "type": "text",
+        "position": {
+          "x": 118,
+          "y": 22.5
+        },
+        "width": 9,
+        "height": 5,
+        "fontSize": 8,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Typ:",
+        "readOnly": true
+      },
+      {
+        "name": "playType",
+        "type": "text",
+        "position": {
+          "x": 127,
+          "y": 22.5
+        },
+        "width": 16,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#0f172a",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Run"
+      },
+      {
+        "name": "lbl_ballHash",
+        "type": "text",
+        "position": {
+          "x": 144,
+          "y": 22.5
+        },
+        "width": 10,
+        "height": 5,
+        "fontSize": 8,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Hash:",
+        "readOnly": true
+      },
+      {
+        "name": "ballHash",
+        "type": "text",
+        "position": {
+          "x": 154,
+          "y": 22.5
+        },
+        "width": 14,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#0f172a",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Middle"
+      },
+      {
+        "name": "lbl_los",
+        "type": "text",
+        "position": {
+          "x": 169,
+          "y": 22.5
+        },
+        "width": 9,
+        "height": 5,
+        "fontSize": 8,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "LOS:",
+        "readOnly": true
+      },
+      {
+        "name": "losYardLine",
+        "type": "text",
+        "position": {
+          "x": 178,
+          "y": 22.5
+        },
+        "width": 14,
+        "height": 5,
+        "fontSize": 8.5,
+        "fontColor": "#0f172a",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "content": "-25"
+      },
+      {
+        "name": "lbl_tags",
+        "type": "text",
+        "position": {
+          "x": 118,
+          "y": 28.5
+        },
+        "width": 10,
+        "height": 5.5,
+        "fontSize": 8,
+        "fontColor": "#475569",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Tags:",
+        "readOnly": true
+      },
+      {
+        "name": "tags",
+        "type": "text",
+        "position": {
+          "x": 128,
+          "y": 28.5
+        },
+        "width": 64,
+        "height": 5.5,
+        "fontSize": 8,
+        "fontColor": "#1e293b",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "content": "Inside Run, Base, 1st & 10"
+      },
+      {
+        "name": "coachingPointsBox",
+        "type": "rectangle",
+        "position": {
+          "x": 15,
+          "y": 38
+        },
+        "width": 180,
+        "height": 11,
+        "borderWidth": 0.4,
+        "borderColor": "#cbd5e1",
+        "color": "#f8fafc",
+        "readOnly": true
+      },
+      {
+        "name": "lbl_coachingPoints",
+        "type": "text",
+        "position": {
+          "x": 18,
+          "y": 39.5
+        },
+        "width": 30,
+        "height": 8,
+        "fontSize": 8.5,
+        "fontColor": "#1e3a8a",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "content": "Coaching Points:",
+        "readOnly": true
+      },
+      {
+        "name": "coachingPoints",
+        "type": "text",
+        "position": {
+          "x": 49,
+          "y": 39.5
+        },
+        "width": 143,
+        "height": 8,
+        "fontSize": 8.5,
+        "fontColor": "#1e293b",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "content": "Omaha-Call bei 3-Tech auf Pulling Guard. Ballcarrier liest Kickout-Block."
+      },
+      {
+        "name": "diagramFrame",
+        "type": "rectangle",
+        "position": {
+          "x": 15,
+          "y": 51
+        },
+        "width": 180,
+        "height": 96,
+        "borderWidth": 0.5,
+        "borderColor": "#0f172a",
+        "color": "#ffffff",
+        "readOnly": true
+      },
+      {
+        "name": "diagramImage",
+        "type": "image",
+        "position": {
+          "x": 16,
+          "y": 52
+        },
+        "width": 178,
+        "height": 94,
+        "content": ""
+      },
+      {
+        "name": "assignments",
+        "type": "table",
+        "position": {
+          "x": 15,
+          "y": 150
+        },
+        "width": 180,
+        "height": 132,
+        "showHead": true,
+        "repeatHead": true,
+        "head": [
+          "Pos",
+          "Assignment"
+        ],
+        "headWidthPercentages": [
+          12,
+          88
+        ],
+        "tableStyles": {
+          "borderWidth": 0.3,
+          "borderColor": "#cbd5e1"
+        },
+        "headStyles": {
+          "fontSize": 9.5,
+          "fontColor": "#ffffff",
+          "backgroundColor": "#1e3a8a",
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "padding": [
+            2,
+            3,
+            2,
+            3
+          ]
+        },
+        "bodyStyles": {
+          "fontSize": 9,
+          "fontColor": "#1e293b",
+          "backgroundColor": "#ffffff",
+          "alternateBackgroundColor": "#f8fafc",
+          "alignment": "left",
+          "verticalAlignment": "middle",
+          "padding": [
+            1.8,
+            3,
+            1.8,
+            3
+          ]
+        },
+        "columnStyles": {
+          "0": {
+            "alignment": "center",
+            "fontColor": "#0f172a"
+          }
+        },
+        "content": "[[\"RT\",\"Secure B gap, Kickout END then move to LB\"],[\"RG\",\"Trap 3 technique - \\\"Omaha\\\" call, if 3 technique is aligned on you, release inside to MLB\"],[\"C\",\"Down block on the 1 technique\"],[\"LG\",\"Trap 3 technique - \\\"Omaha\\\" call, if 3 technique is aligned on you, release inside to MLB\"],[\"LT\",\"Secure B gap, Kickout END then move to LB\"],[\"Y\",\"Secure C gap, Kickout END\"],[\"X\",\"WR blocking rules\"],[\"Z\",\"WR blocking rules\"],[\"A\",\"Fake Toss\"],[\"B\",\"Fake toss path, receive hand -off\"],[\"QB\",\"Reverse out, fake toss, hand - off to FB\"]]"
+      }
+    ]
+  ]
+}
