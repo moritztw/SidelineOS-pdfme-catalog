@@ -71,6 +71,36 @@
       ]
     },
     {
+      "id": "playbook_A4_full",
+      "name": "Playbook – Spielzugblatt (Diagramm & Assignments)",
+      "version": "1.0.0",
+      "descriptionDe": "A4-Hochformat-Spielzugblatt für American Football mit Spielzug-Diagramm, Formations-/Situationsdaten, Coaching Points und Positions-Assignments.",
+      "descriptionEn": "A4 portrait American football play sheet featuring play diagram, formation/situation metadata, coaching points, and position assignments table.",
+      "category": "playbook",
+      "domain": "playbook",
+      "author": "moritztw",
+      "pdfmeVersion": "6.2.8",
+      "minPluginVersion": "0.1.0",
+      "templatePath": "templates/playbook_A4_full/template.json",
+      "sampleDataPath": "templates/playbook_A4_full/sample-data.json",
+      "sha256": "08052caaf365ee0bcae5bc338bfd1b4c4f9fd258e9f4b1b91a368ce87ea64361",
+      "placeholders": [
+        "playName",
+        "playbookName",
+        "teamName",
+        "season",
+        "formationName",
+        "formationTag",
+        "playType",
+        "ballHash",
+        "losYardLine",
+        "tags",
+        "coachingPoints",
+        "diagramImage",
+        "assignments"
+      ]
+    },
+    {
       "id": "attendance-sheet",
       "name": "Trainings-Anwesenheitsliste",
       "version": "1.0.0",
