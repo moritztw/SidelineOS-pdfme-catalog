@@ -71,7 +71,7 @@
       ]
     },
     {
-      "id": "playbook_A4_full",
+      "id": "playbook-A4-full",
       "name": "Playbook – Spielzugblatt (Diagramm & Assignments)",
       "version": "1.0.0",
       "descriptionDe": "A4-Hochformat-Spielzugblatt für American Football mit Spielzug-Diagramm, Formations-/Situationsdaten, Coaching Points und Positions-Assignments.",
@@ -81,8 +81,8 @@
       "author": "moritztw",
       "pdfmeVersion": "6.2.8",
       "minPluginVersion": "0.1.0",
-      "templatePath": "templates/playbook_A4_full/template.json",
-      "sampleDataPath": "templates/playbook_A4_full/sample-data.json",
+      "templatePath": "templates/playbook-A4-full/template.json",
+      "sampleDataPath": "templates/playbook-A4-full/sample-data.json",
       "sha256": "08052caaf365ee0bcae5bc338bfd1b4c4f9fd258e9f4b1b91a368ce87ea64361",
       "placeholders": [
         "playName",
